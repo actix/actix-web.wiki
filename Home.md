@@ -1,1 +1,1 @@
-Welcome to the actix-web wiki!
+- [FAQ](FAQ)
