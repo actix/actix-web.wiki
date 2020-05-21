@@ -1,2 +1,0 @@
-- [Examples](https://github.com/actix/examples)
-- [Website](https://actix.rs)
