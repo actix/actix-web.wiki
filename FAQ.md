@@ -5,7 +5,7 @@ The examples repo (https://github.com/actix/examples) projects and links to comm
 
 ## [awc] How can I increase the payload limit for response bodies?
 
-```
+```rust
 #[actix_rt::main]
 async fn main() -> std::io::Result<()> {
     let res = awc::Client::new()
