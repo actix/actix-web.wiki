@@ -12,7 +12,7 @@
 
 ## Release:
 1. `rm Cargo.lock`
-1. Navigate to package directory (`cargo publish` doesn't support `--pacakge` option).
+1. Navigate to package directory (`cargo publish` doesn't support `--package` option).
 1. `cargo clean`
 1. `cargo publish --dry-run`
 1. `cargo publish`
