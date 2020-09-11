@@ -1,7 +1,6 @@
 # Announcing Actix Web v3.0
 
-<iframe  title="YouTube video player" width="480" height="390" src="https://www.youtube.com/watch?v=JnA6Q-CPL3E?autoplay=1" frameborder="0" allowfullscreen></iframe>
-
+[![safety dance](https://img.youtube.com/vi/JnA6Q-CPL3E/0.jpg)](https://www.youtube.com/watch?v=JnA6Q-CPL3E "actix-web v3 safety dance")
 
 We are pleased to announce the next major release for actix-web, v3.0!  This is the safest, most stable version yet.  ***We highly recommend everyone upgrade to v3 ASAP to benefit*** ***from*** ***these improvements.***  Further, v3 introduces several other improvements with minimal breaking changes.
 
