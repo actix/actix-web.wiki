@@ -7,7 +7,7 @@ This is a significant release for several reasons:
 
 - It is the first major release following changes in project leadership.  The Actix ecosystem is now entirely community-driven, including a significant number of contributions from dozens of members of the Rust community. A big thanks to all the hands that helped make this release happen.
 - Actix-Web and its dependent crates in the actix-net repo are more stable than ever.  Extensive usage of the projects helped us resolve memory leaks.  Deep analysis of unsafe blocks helped pinpoint concerns of undefined behavior and every known concern was addressed for this release.
-- Ergonomics have improved.  It’s easier to get going with a single `actix_web = "3"`  import because now `#[actix_web::main]` will do the same as `#[``actix_rt::mai``n]` from v2. In fact, the entire runtime crate is re-exported as `actix_web::rt`, too.
+- Ergonomics have improved.  It’s easier to get going with a single `actix_web = "3"`  import because now `#[actix_web::main]` will do the same as `#[actix_rt::main]` from v2. In fact, the entire runtime crate is re-exported as `actix_web::rt`, too.
 - Improvements to data containers: default services can now access app data, `Resource`s and `Scope`s can access parent data while holding their own data, and `ServiceRequest::app_data` returns `T` instead of `Data<T>` which fully enables passing custom types between middleware, extractors and handlers.
 
 Check out what else is new and what's changed in [the changelog](https://github.com/actix/actix-web/blob/master/CHANGES.md) and [the migration/breaking change notes](https://github.com/actix/actix-web/blob/master/MIGRATION.md). Actix-Web’s minimum supported Rust version (MSRV) is now 1.42 (released in March 2020). 
