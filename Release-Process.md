@@ -1,7 +1,7 @@
 ## Prepare:
 1. Update version number in `Cargo.toml`.
-1. Endure badge versions in README are up to date.
 1. Give release number and date to unreleased section of changelog (and re-add unreleased section).
+1. Update badge versions in README(s).
 1. Submit merge request with updated files.
 
 ## Tag:
