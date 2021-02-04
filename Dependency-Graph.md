@@ -1,7 +1,7 @@
 ## Web Focussed
 
-![web-focussed](https://i.imgur.com/GKpjeUs.png)
+![web-focussed](https://i.imgur.com/8p9M6Ed.png)
 
  Web Only | Net Only 
 --------- | -------
-![web-only](https://i.imgur.com/6w7oxzS.png)  | ![net-only](https://i.imgur.com/wjh0G8Y.png)
+![web-only](https://i.imgur.com/gREJTcw.png)  | ![net-only](https://i.imgur.com/KpyGrvD.png)
