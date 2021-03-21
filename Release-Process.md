@@ -1,6 +1,7 @@
 ## Prepare:
 1. Update version number in `Cargo.toml`.
 1. Update dependent crates in repo with new version.
+  1. Check deps.rs for crates with outdated or known-vulnerable version ranges.
 1. Give release number and date to unreleased section of changelog (and re-add unreleased section).
 1. Update badge versions in README(s).
 1. Submit merge request with updated files.
