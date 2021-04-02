@@ -4,4 +4,4 @@
 
  Web Only | Net Only 
 --------- | -------
-![web-only](https://i.imgur.com/Ye2cErX.png)  | ![net-only](https://i.imgur.com/KpyGrvD.png)
+![web-only](https://i.imgur.com/aHaOwMs.png)  | ![net-only](https://i.imgur.com/kzTVnkC.png)
