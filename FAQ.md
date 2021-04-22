@@ -2,6 +2,16 @@
 
 The examples repo (https://github.com/actix/examples) projects and links to community samples in readme.
 
+## How can I return `App` from a function / why is `AppEntry` private?
+
+`App` is a complex type and not intended to be returned from a function directly. The [`App::configure`](https://docs.rs/actix-web/3/actix_web/struct.App.html#method.configure) method provides a way to move routing setup to a shared function. In rare cases, a simple macro can be used for App setup. For discussion see: 
+[#1156](https://github.com/actix/actix-web/issues/1156)
+[#2073](https://github.com/actix/actix-web/issues/2073)
+[#2039](https://github.com/actix/actix-web/issues/2039)
+[#1005](https://github.com/actix/actix-web/issues/1005)
+[#780](https://github.com/actix/actix-web/issues/780)
+[#2082](https://github.com/actix/actix-web/issues/2082)
+
 
 ## How do I use async/await inside a WebSocket handler?
 
