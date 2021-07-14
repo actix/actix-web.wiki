@@ -11,6 +11,7 @@ The examples repo (https://github.com/actix/examples) projects and links to comm
 [#2039](https://github.com/actix/actix-web/issues/2039)
 [#2073](https://github.com/actix/actix-web/issues/2073)
 [#2082](https://github.com/actix/actix-web/issues/2082)
+[#2301](https://github.com/actix/actix-web/pull/2301)
 
 
 ## How do I use async/await inside a WebSocket handler?
