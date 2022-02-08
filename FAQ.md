@@ -13,7 +13,7 @@ The examples repo (https://github.com/actix/examples) projects and links to comm
 [#2082](https://github.com/actix/actix-web/issues/2082)
 [#2301](https://github.com/actix/actix-web/pull/2301)
 
-(TODO: This is changing in v4.)
+(TODO: This will be possible in v4.)
 
 ## How do I use async/await inside a WebSocket handler?
 
