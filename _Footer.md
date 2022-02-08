@@ -1,1 +1,1 @@
-Ask Questions in the [Gitter Chat](https://gitter.im/actix/actix-web) 
+Ask Questions in the [Discord Server](https://discord.gg/NWpN5mmg3x) 
