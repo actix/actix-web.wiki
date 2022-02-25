@@ -17,7 +17,7 @@ Our MSRV policy is that we will support at least all Rust versions released in t
 [#2082](https://github.com/actix/actix-web/issues/2082)
 [#2301](https://github.com/actix/actix-web/pull/2301)
 
-(TODO: This is be possible in Actix Web v4.)
+(TODO: This is possible in Actix Web v4.)
 
 ## How do I use async/await inside a WebSocket handler?
 
