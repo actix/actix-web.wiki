@@ -19,7 +19,7 @@ The [migration guide] contains explanations and diffs showing how to update. It 
 
 The team learned a lot while working towards this release. Expect shorter beta periods between releases.
 
-The other crates in the `actix-web` ecosystem will be stabilized in the coming few days.
+The other crates in the `actix-web` ecosystem will be stabilized in the next few days.
 
 The first couple of point releases for the v4 cycle are largely planned out. Many of the items slated for inclusion are already available in the [`actix-web-lab`] crate.
 
