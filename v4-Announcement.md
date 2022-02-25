@@ -13,9 +13,11 @@ Key changes include:
 - Reducing the number of paper-cuts and non-obvious behavior in specific APIs.
 - Vastly improved documentation on a large number of key items.
 
-The [migration guide] has explanations and diffs showing how to update. It is worth reading at least the items marked with a warning emoji because these show behavioral changes and will not surface compiler errors. Changelogs for `actix-http` and `actix-web` contain the complete, exhaustive list (~400 entries) of changes.
+The [migration guide] contains explanations and diffs showing how to update. It is worth reading at least the items marked with a warning emoji because these show behavioral changes and will not surface compiler errors. Changelogs for `actix-http` and `actix-web` contain the complete, exhaustive list (~400 entries) of changes.
 
 ## Looking Forward
+
+The team learned a lot while working towards this release.  Expect shorter beta periods between releases.
 
 The first couple of point releases for the v4 cycle are largely planned out. Many of the items slated for inclusion are already available in the [`actix-web-lab`] crate.
 
