@@ -1,10 +1,10 @@
 # Announcing Actix Web v4.0
 
-We are very pleased to announce v4.0 of Actix Web -- 4 years in the making!  Actix Web, written in Rust, is a flexible, high-performance web framework used to create web services, from monolith to micro.  You could rely on it to build your most mission-critical systems.  
+We are very pleased to announce v4.0 of Actix Web! Actix Web, written in Rust, is a flexible, high-performance web framework used to create web services, from monolith to micro. You could rely on it to build your most mission-critical systems.  
 
 ## Key Changes
 
-The v4 release have been a community-driven effort, with of over 600 commits by 57 contributors!  We've come a long way together.
+The v4 release have been a community-driven effort, with of over 600 commits by 57 contributors! We've come a long way together.
 Key changes include:
 
 - Full compatibility with Tokio v1 ecosystem including `#[tokio::main]` support.
@@ -17,7 +17,7 @@ The [migration guide] contains explanations and diffs showing how to update. It 
 
 ## Looking Forward
 
-The team learned a lot while working towards this release.  Expect shorter beta periods between releases.
+The team learned a lot while working towards this release. Expect shorter beta periods between releases.
 
 The first couple of point releases for the v4 cycle are largely planned out. Many of the items slated for inclusion are already available in the [`actix-web-lab`] crate.
 
