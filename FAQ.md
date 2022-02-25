@@ -2,6 +2,10 @@
 
 The examples repo (https://github.com/actix/examples) projects and links to community samples in readme.
 
+## What is the MSRV policy of Actix Web?
+
+Our MSRV policy is that we will support at least all Rust versions released in the last 6 months.
+
 ## How can I return `App` from a function / why is `AppEntry` private?
 
 `App` is a complex type and not intended to be returned from a function directly. The [`App::configure`](https://docs.rs/actix-web/3/actix_web/struct.App.html#method.configure) method provides a way to move routing setup to a shared function. In rare cases, a simple macro can be used for App setup. References:
