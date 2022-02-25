@@ -1,6 +1,6 @@
 # Announcing Actix Web v4.0
 
-We are very pleased to announce v4.0 of Actix-web.  Actix-web, written in Rust, is a flexible, high-performance web framework used to create enterprise services, from monolith to micro.  You could rely on it to build your most mission-critical systems.  
+We are very pleased to announce v4.0 of Actix Web.  Actix Web, written in Rust, is a flexible, high-performance web framework used to create web services, from monolith to micro.  You could rely on it to build your most mission-critical systems.  
 
 ## Key Changes
 
