@@ -18,7 +18,7 @@ The [migration guide] has explanations and diffs showing how to update. It is wo
 
 ## Looking Foward
 
-The point releases for the v4 cycle are largely planned out. Many of the items slated for inclusion are already available in the [`actix-web-lab`] crate.
+The first couple of point releases for the v4 cycle are largely planned out. Many of the items slated for inclusion are already available in the [`actix-web-lab`] crate.
 
 [migration guide]: https://github.com/actix/actix-web/blob/master/actix-web/MIGRATION-4.0.md
 [`actix-web-lab`]: https://crates.io/crates/actix-web-lab
