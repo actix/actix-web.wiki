@@ -4,7 +4,7 @@ The examples repo (https://github.com/actix/examples) projects and links to comm
 
 ## What is the MSRV policy of Actix Web?
 
-Our MSRV policy is that we will support at least all Rust versions released in the last 6 months.
+Our MSRV policy is that we will support at least all Rust versions released in the last 6 months. I.e., the MSRV may be bumped in a minor release.
 
 ## How can I return `App` from a function / why is `AppEntry` private?
 
