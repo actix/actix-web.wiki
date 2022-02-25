@@ -1,6 +1,6 @@
 # Announcing Actix Web v4.0
 
-We are very pleased to announce v4.0 of Actix Web! Actix Web, written in Rust, is a flexible, high-performance web framework used to create web services, from monolith to micro. You could rely on it to build your most mission-critical systems.  
+We are very pleased to announce v4.0 of Actix Web! Actix Web, written in Rust, is a powerful, high-performance web framework used to create web services, from monolith to micro. You can rely on it to build your most mission-critical systems.  
 
 ## Key Changes
 
@@ -18,6 +18,8 @@ The [migration guide] contains explanations and diffs showing how to update. It 
 ## Looking Forward
 
 The team learned a lot while working towards this release. Expect shorter beta periods between releases.
+
+The other crates in the `actix-web` ecosystem will be stabilized in the coming few days.
 
 The first couple of point releases for the v4 cycle are largely planned out. Many of the items slated for inclusion are already available in the [`actix-web-lab`] crate.
 
