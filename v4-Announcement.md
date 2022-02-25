@@ -15,7 +15,7 @@ Key changes include:
 
 The [migration guide] has explanations and diffs showing how to update. It is worth reading at least the items marked with a warning emoji because these show behavioral changes and will not surface compiler errors. Changelogs for `actix-http` and `actix-web` contain the complete, exhaustive list (~400 entries) of changes.
 
-## Looking Foward
+## Looking Forward
 
 The first couple of point releases for the v4 cycle are largely planned out. Many of the items slated for inclusion are already available in the [`actix-web-lab`] crate.
 
