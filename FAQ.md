@@ -12,6 +12,8 @@ Not yet documented. See [this test](https://github.com/actix/actix-web/blob/b1c8
 
 ## How do I use async/await inside a WebSocket handler?
 
+Async behavior in `actix` handlers is less ergonomic than the standard async/await systems in Rust, but it is achiveable.
+
 ```rust
 struct StreamActor;
 impl Actor for StreamActor {
@@ -35,6 +37,8 @@ impl StreamHandler<StreamMessage> for StreamActor {
     }
 }
 ```
+
+Also see this test file for more examples: https://github.com/actix/actix/blob/master/actix/tests/test_fut.rs
 
 ## [awc] How can I increase the payload limit for response bodies?
 
