@@ -10,7 +10,7 @@ Our MSRV policy is that we will support at least all Rust versions released in t
 
 Not yet documented. See [this test](https://github.com/actix/actix-web/blob/b1c85ba85be91b5ea34f31264853b411fadce1ef/actix-web/src/app.rs#L698) for how to return `App`.
 
-TL;DR
+TL;DR:
 
 ```rust
 pub fn my_app() -> App<
